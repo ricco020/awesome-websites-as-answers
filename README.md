@@ -27,6 +27,7 @@ Awesome list of websites that can be used as answers, contributions welcome!
 - https://conventionalcomments.org - Comments that are easy to grok and grep
 - https://nomeatproxy.com - Don't just relay AI output without thinking
 - https://react-file-structure.surge.sh/ - How to structure files in a React project
+- https://z-ax.com/countdown/new-year-2027/ - How long until New Year 2027 in my time zone?
 
 ## Criteria
 
